@@ -18,7 +18,7 @@ export default function About() {
         {[
           { icon: Sparkles, title: 'Foco em qualidade', desc: 'Curadoria de marcas e produtos testados pelo nosso time.' },
           { icon: Wrench, title: 'Suporte especializado', desc: 'Acompanhamento técnico antes, durante e depois da compra.' },
-          { icon: ShieldCheck, title: 'Compromisso com você', desc: 'Atendimento humano, transparência e garantia em todos os produtos.' },
+          { icon: ShieldCheck, title: 'Compromisso com você', desc: 'Atendimento humano, transparência e 1 ano de garantia nas impressoras.' },
         ].map((it) => (
           <div key={it.title} className="card p-6">
             <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-ink text-bg">

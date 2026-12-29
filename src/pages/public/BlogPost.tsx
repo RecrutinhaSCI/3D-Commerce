@@ -36,7 +36,7 @@ export default function BlogPost() {
           <Clock className="h-3 w-3" /> {post.readTime} · por {post.author}
         </p>
         <img
-          src={post.cover || bannerSvg(post.title, index, ['#0F1115', '#22D3EE'])}
+          src={post.cover || bannerSvg(post.title, index, ['#050505', '#00AE42'])}
           alt=""
           className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover"
         />

@@ -17,7 +17,6 @@ export default function Cart() {
     appliedCoupon, applyCoupon, removeCoupon, revalidateCoupon, couponLoading, couponError,
   } = useCartStore();
   const products = useAdminDataStore((s) => s.products);
-  const freeShippingThreshold = useAdminDataStore((s) => s.settings.freeShippingThreshold);
   const [code, setCode] = useState('');
   const navigate = useNavigate();
 
@@ -171,7 +170,7 @@ export default function Cart() {
           )}
 
           <p className="mt-4 text-[11px] text-ink-mute">
-            Frete grátis (PAC) acima de {formatBRL(freeShippingThreshold)}. Valor final calculado no checkout.
+            Frete calculado conforme endereço, confirmar com a equipe.
           </p>
 
           <Button fullWidth className="mt-5" onClick={() => navigate('/checkout')}>

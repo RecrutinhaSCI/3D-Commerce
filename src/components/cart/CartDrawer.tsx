@@ -15,7 +15,6 @@ export function CartDrawer() {
   const setOpen = useUIStore((s) => s.setCartOpen);
   const { items, updateQty, removeItem, appliedCoupon, revalidateCoupon, busyItems } = useCartStore();
   const products = useAdminDataStore((s) => s.products);
-  const freeShippingThreshold = useAdminDataStore((s) => s.settings.freeShippingThreshold);
   const navigate = useNavigate();
 
   const subtotal = getCartSubtotal(items, products);
@@ -140,7 +139,7 @@ export function CartDrawer() {
               </div>
             </dl>
             <p className="mt-2 text-[11px] text-ink-mute">
-              Frete grátis (PAC) acima de {formatBRL(freeShippingThreshold)}.
+              Frete calculado conforme endereço, confirmar com a equipe.
             </p>
             <div className="mt-4 space-y-2">
               <Button

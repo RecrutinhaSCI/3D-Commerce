@@ -27,7 +27,7 @@ export function Footer() {
           <Logo />
           <p className="mt-4 text-sm leading-relaxed text-ink-mute">
             {settings.footerDescription ||
-              'Especialistas em impressoras 3D, filamentos, resinas e acessórios. Loja física em Bento Gonçalves e envio para todo o Brasil.'}
+              'Especialistas em impressoras 3D, filamentos e acessórios. Loja física em Bento Gonçalves e envio para todo o Brasil.'}
           </p>
           {settings.footerShowSocials && (
             <div className="mt-5 flex items-center gap-3">
@@ -57,7 +57,7 @@ export function Footer() {
                 href={whatsappContact()}
                 target="_blank"
                 rel="noreferrer noopener"
-                className="rounded-full border border-ink-line p-2 text-ink-soft transition hover:bg-emerald-50 hover:text-emerald-600"
+                className="rounded-full border border-ink-line p-2 text-ink-soft transition hover:bg-accent/10 hover:text-accent-dark"
                 aria-label="Falar pelo WhatsApp"
               >
                 <MessageCircle className="h-4 w-4" />
@@ -122,9 +122,9 @@ export function Footer() {
                 target="_blank"
                 rel="noreferrer noopener"
                 aria-label={`WhatsApp ${site.whatsappDisplay}`}
-                className="group flex items-start gap-2.5 text-ink-soft transition hover:text-emerald-600"
+                className="group flex items-start gap-2.5 text-ink-soft transition hover:text-accent-dark"
               >
-                <MessageCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-ink-mute group-hover:text-emerald-600" />
+                <MessageCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-ink-mute group-hover:text-accent-dark" />
                 <span>{site.whatsappDisplay}</span>
               </a>
             </li>

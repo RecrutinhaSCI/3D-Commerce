@@ -11,7 +11,7 @@ export const seedFaqs: FAQ[] = [
     id: 'faq-2',
     question: 'A loja tem atendimento físico?',
     answer:
-      "Sim. Estamos no L'América Shopping Center, em Bento Gonçalves/RS. Atendimento de segunda a sábado.",
+      "Sim. Estamos no L'América Shopping Center, em Bento Gonçalves/RS. Atendimento de terça a domingo.",
   },
   {
     id: 'faq-3',
@@ -29,7 +29,13 @@ export const seedFaqs: FAQ[] = [
     id: 'faq-5',
     question: 'O produto tem garantia?',
     answer:
-      'Todas as impressoras 3D contam com garantia mínima de 12 meses. Filamentos e acessórios têm garantia contra defeitos de fabricação.',
+      'Sim. Impressoras compradas na loja têm 1 ano de garantia e desconto em manutenção. Filamentos e acessórios têm garantia contra defeitos de fabricação.',
+  },
+  {
+    id: 'faq-7',
+    question: 'Vocês fazem manutenção de impressoras?',
+    answer:
+      'Sim, somente em máquinas compradas na 3DCommerce.',
   },
   {
     id: 'faq-6',

@@ -1,12 +1,12 @@
 type Variant = 'filament' | 'resin' | 'printer' | 'accessory' | 'ready' | 'generic';
 
 const palettes: Record<Variant, [string, string, string]> = {
-  filament: ['#0F1115', '#22D3EE', '#FAFAF7'],
-  resin: ['#1F2329', '#A78BFA', '#F4F4F0'],
-  printer: ['#0F1115', '#475569', '#FAFAF7'],
-  accessory: ['#2A2D33', '#22D3EE', '#FAFAF7'],
-  ready: ['#1F2329', '#F59E0B', '#FAFAF7'],
-  generic: ['#0F1115', '#22D3EE', '#FAFAF7'],
+  filament: ['#050505', '#00AE42', '#FFFFFF'],
+  resin: ['#1F2329', '#007A2F', '#FFFFFF'],
+  printer: ['#050505', '#475569', '#FFFFFF'],
+  accessory: ['#2A2D33', '#00AE42', '#FFFFFF'],
+  ready: ['#1F2329', '#F59E0B', '#FFFFFF'],
+  generic: ['#050505', '#00AE42', '#FFFFFF'],
 };
 
 export function productSvg(
@@ -52,7 +52,7 @@ export function productSvg(
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
 
-export function bannerSvg(title: string, seed = 0, palette: [string, string] = ['#0F1115', '#22D3EE']): string {
+export function bannerSvg(title: string, seed = 0, palette: [string, string] = ['#050505', '#00AE42']): string {
   const [a, b] = palette;
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice">
@@ -63,10 +63,10 @@ export function bannerSvg(title: string, seed = 0, palette: [string, string] = [
     </linearGradient>
   </defs>
   <rect width="1600" height="600" fill="url(#bg${seed})"/>
-  <g opacity="0.15" stroke="#FAFAF7" stroke-width="1" fill="none">
+  <g opacity="0.15" stroke="#FFFFFF" stroke-width="1" fill="none">
     ${Array.from({ length: 14 }, (_, i) => `<line x1="0" y1="${i * 50}" x2="1600" y2="${i * 50 - 200}" />`).join('')}
   </g>
-  <text x="80" y="320" font-family="Space Grotesk, Inter, sans-serif" font-size="72" font-weight="700" fill="#FAFAF7">${title}</text>
+  <text x="80" y="320" font-family="Space Grotesk, Inter, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">${title}</text>
 </svg>`;
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }

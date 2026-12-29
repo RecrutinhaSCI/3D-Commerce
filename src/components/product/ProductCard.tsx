@@ -49,7 +49,7 @@ export function ProductCard({ product, reveal = true }: { product: Product; reve
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.35 }}
       whileHover={{ y: -4 }}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-line/70 bg-bg-card shadow-soft transition-all duration-300 hover:border-ink/20 hover:shadow-[0_20px_50px_-15px_rgba(15,17,21,0.18)]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-line/70 bg-bg-card shadow-soft transition-all duration-300 hover:border-ink/20 hover:shadow-[0_20px_50px_-15px_rgba(5,5,5,0.18)]"
     >
       <Link to={`/produto/${product.slug}`} className="relative block overflow-hidden bg-bg-soft">
         <div className="absolute left-3 top-3 z-10 flex flex-col gap-1">
@@ -105,8 +105,8 @@ export function ProductCard({ product, reveal = true }: { product: Product; reve
             {product.promoPrice ? formatBRL(product.price) : ' '}
           </p>
           <p className="price-display text-xl font-bold leading-none text-ink">{formatBRL(effective)}</p>
-          <p className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+          <p className="inline-flex items-center gap-1 text-[11px] font-semibold text-accent-dark">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
             {formatBRL(pix)} no Pix
           </p>
         </div>
@@ -138,11 +138,11 @@ export function ProductCard({ product, reveal = true }: { product: Product; reve
                   href={whatsappProduct(product)}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center justify-center rounded-xl border border-ink-line bg-bg-soft px-2.5 transition hover:border-emerald-400 hover:bg-emerald-50"
+                  className="inline-flex items-center justify-center rounded-xl border border-ink-line bg-bg-soft px-2.5 transition hover:border-accent hover:bg-accent/10"
                   onClick={(e) => e.stopPropagation()}
                   aria-label="Tirar dúvida no WhatsApp"
                 >
-                  <MessageCircle className="h-4 w-4 text-emerald-600" />
+                  <MessageCircle className="h-4 w-4 text-accent-dark" />
                 </a>
               )}
             </>

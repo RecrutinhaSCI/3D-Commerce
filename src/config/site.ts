@@ -24,6 +24,13 @@ export const site = {
     encodeURIComponent("L'América Shopping Center, Rua 13 de Maio 877, Bento Gonçalves, RS") +
     '&output=embed',
   city: 'Bento Gonçalves/RS',
+  /** Horário da loja física — FONTE ÚNICA (página de contato). */
+  openingHours: [
+    { days: 'Segunda', hours: 'fechado' },
+    { days: 'Terça, quarta e sexta', hours: '9h às 20h' },
+    { days: 'Quinta', hours: '10h30 às 20h' },
+    { days: 'Sábado e domingo', hours: '13h30 às 20h' },
+  ],
   cnpj: '66.771.571/0001-38',
   shippingNote: 'Enviamos para todo o Brasil',
   freeShippingThreshold: 299,

@@ -11,45 +11,38 @@ import { categoryPath, findMaterialCategory } from '@/utils/categoryGroups';
 const materials = [
   {
     name: 'PLA',
-    color: '#22D3EE',
+    color: '#00AE42',
     intro: 'O filamento mais usado no mundo. Fácil de imprimir, biodegradável, ótimo acabamento.',
     bestFor: 'Iniciantes, peças decorativas, protótipos e brinquedos.',
     avoid: 'Peças expostas ao sol direto ou a temperaturas acima de 60°C.',
   },
   {
     name: 'PETG',
-    color: '#34D399',
+    color: '#050505',
     intro: 'Equilíbrio entre PLA e ABS. Mais resistente, brilhante e bom para peças funcionais.',
     bestFor: 'Suportes, peças mecânicas leves, embalagens, projetos ao ar livre.',
     avoid: 'Pode ser pegajoso na adesão se mal calibrado.',
   },
   {
     name: 'ABS',
-    color: '#F472B6',
+    color: '#6B7280',
     intro: 'Material clássico da indústria. Resistente ao calor e a impactos, exige câmara fechada.',
     bestFor: 'Peças funcionais, componentes automotivos, eletrônicos.',
     avoid: 'Iniciantes sem câmara fechada — sofre com contração e odor.',
   },
   {
     name: 'ASA',
-    color: '#F59E0B',
+    color: '#007A2F',
     intro: 'Parente do ABS com resistência a raios UV e ao tempo. Mantém cor e forma ao ar livre.',
     bestFor: 'Peças externas, suportes, carenagens e componentes expostos ao sol.',
     avoid: 'Impressoras abertas e sem ventilação — exige câmara fechada e local arejado.',
   },
   {
     name: 'TPU',
-    color: '#FB7185',
+    color: '#4FD17F',
     intro: 'Filamento flexível e emborrachado, com ótima resistência a impacto e desgaste.',
     bestFor: 'Capas, vedações, amortecedores, pneus e peças que precisam dobrar.',
     avoid: 'Velocidade alta e extrusoras Bowden longas — imprima devagar.',
-  },
-  {
-    name: 'Resina',
-    color: '#A78BFA',
-    intro: 'Para impressoras LCD/SLA. Resolução excepcional, ideal para miniaturas.',
-    bestFor: 'Miniaturas, jóias, modelos dentais, brinquedos detalhados.',
-    avoid: 'Requer EPI, lavagem e cura UV no pós-processo.',
   },
 ];
 
@@ -96,7 +89,7 @@ export default function Materials() {
               <p className="mt-3 text-ink-soft">{m.intro}</p>
               <div className={`mt-5 grid grid-cols-1 gap-4 ${image ? 'lg:grid-cols-2' : 'md:grid-cols-2'}`}>
                 <div className="rounded-xl bg-bg-soft p-4">
-                  <p className="text-xs font-bold uppercase tracking-widest text-emerald-600">Indicado para</p>
+                  <p className="text-xs font-bold uppercase tracking-widest text-accent-dark">Indicado para</p>
                   <p className="mt-1 text-sm">{m.bestFor}</p>
                 </div>
                 <div className="rounded-xl bg-bg-soft p-4">
