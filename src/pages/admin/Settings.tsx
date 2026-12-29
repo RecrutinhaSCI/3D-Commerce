@@ -202,7 +202,7 @@ export default function Settings() {
 
         <div className="card space-y-4 p-5">
           <h2 className="text-base font-bold">Frete e pagamentos</h2>
-          <div><Label>Mensagem de envio (topbar)</Label><Input {...register('shippingNote')} error={errors.shippingNote?.message} /></div>
+          <div><Label>Mensagem de envio (página Sobre)</Label><Input {...register('shippingNote')} error={errors.shippingNote?.message} /></div>
           <div className="grid grid-cols-2 gap-3">
             <div><Label>Frete grátis a partir de (R$)</Label><Input type="number" {...register('freeShippingThreshold')} error={errors.freeShippingThreshold?.message} /></div>
             <div><Label>Desconto Pix (%)</Label><Input type="number" {...register('pixDiscountPercent')} error={errors.pixDiscountPercent?.message} /></div>
