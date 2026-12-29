@@ -5,7 +5,7 @@ import { site } from '@/config/site';
 
 const steps = [
   { icon: ShoppingBag, title: 'Escolha seu produto', desc: 'Use a busca, filtros ou navegue pelas categorias para encontrar o que precisa.' },
-  { icon: CreditCard, title: 'Finalize com segurança', desc: `Pix com desconto, cartão de crédito em até ${site.installments.max}x${site.installments.interestFree ? ' sem juros' : ''} ou boleto. Cupons e frete grátis automáticos.` },
+  { icon: CreditCard, title: 'Finalize com segurança', desc: `Impressora em até ${site.installments.max}x${site.installments.interestFree ? ' sem juros' : ''} no cartão ou à vista no Pix ou dinheiro. Personalizado com 50% de sinal e o restante na retirada, ou 100% antecipado.` },
   { icon: Truck, title: 'Receba em casa', desc: 'Despachamos para todo o Brasil. Você acompanha cada etapa do seu pedido.' },
   { icon: MessageCircle, title: 'Suporte completo', desc: 'Antes, durante e depois — nossa equipe está no WhatsApp para te ajudar.' },
 ];

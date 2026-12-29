@@ -22,7 +22,7 @@ function BannerContent({ banner }: { banner: Banner }) {
         <div
           className="absolute inset-0"
           style={{
-            background: `linear-gradient(135deg, ${banner.bgFrom ?? '#0F1115'}, ${banner.bgTo ?? '#22D3EE'})`,
+            background: `linear-gradient(135deg, ${banner.bgFrom ?? '#050505'}, ${banner.bgTo ?? '#00AE42'})`,
           }}
         />
       )}

@@ -33,7 +33,7 @@ export function CategoryCards() {
           >
             <Link
               to={categoryPath(c.slug)}
-              className="group relative flex h-36 flex-col justify-between overflow-hidden rounded-2xl border border-ink-line/70 bg-bg-card p-5 transition-all duration-300 hover:-translate-y-1 hover:border-ink/20 hover:shadow-[0_18px_40px_-15px_rgba(15,17,21,0.18)]"
+              className="group relative flex h-36 flex-col justify-between overflow-hidden rounded-2xl border border-ink-line/70 bg-bg-card p-5 transition-all duration-300 hover:-translate-y-1 hover:border-ink/20 hover:shadow-[0_18px_40px_-15px_rgba(5,5,5,0.18)]"
             >
               {c.image ? (
                 <>
@@ -49,11 +49,11 @@ export function CategoryCards() {
                 <>
                   <span
                     className="absolute -right-10 -top-10 h-32 w-32 rounded-full opacity-[0.13] blur-2xl transition-transform duration-500 group-hover:scale-125"
-                    style={{ background: c.color ?? '#22D3EE' }}
+                    style={{ background: c.color ?? '#00AE42' }}
                   />
                   <span
                     className="absolute -right-3 -top-3 h-12 w-12 rounded-full opacity-30 ring-1 ring-inset"
-                    style={{ background: c.color ?? '#22D3EE', boxShadow: `inset 0 0 0 1px ${c.color ?? '#22D3EE'}40` }}
+                    style={{ background: c.color ?? '#00AE42', boxShadow: `inset 0 0 0 1px ${c.color ?? '#00AE42'}40` }}
                   />
                 </>
               )}

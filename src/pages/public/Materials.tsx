@@ -11,14 +11,14 @@ import { categoryPath, findMaterialCategory } from '@/utils/categoryGroups';
 const materials = [
   {
     name: 'PLA',
-    color: '#22D3EE',
+    color: '#00AE42',
     intro: 'O filamento mais usado no mundo. Fácil de imprimir, biodegradável, ótimo acabamento.',
     bestFor: 'Iniciantes, peças decorativas, protótipos e brinquedos.',
     avoid: 'Peças expostas ao sol direto ou a temperaturas acima de 60°C.',
   },
   {
     name: 'PETG',
-    color: '#34D399',
+    color: '#050505',
     intro: 'Equilíbrio entre PLA e ABS. Mais resistente, brilhante e bom para peças funcionais.',
     bestFor: 'Suportes, peças mecânicas leves, embalagens, projetos ao ar livre.',
     avoid: 'Pode ser pegajoso na adesão se mal calibrado.',
@@ -43,13 +43,6 @@ const materials = [
     intro: 'Filamento flexível e emborrachado, com ótima resistência a impacto e desgaste.',
     bestFor: 'Capas, vedações, amortecedores, pneus e peças que precisam dobrar.',
     avoid: 'Velocidade alta e extrusoras Bowden longas — imprima devagar.',
-  },
-  {
-    name: 'Resina',
-    color: '#A78BFA',
-    intro: 'Para impressoras LCD/SLA. Resolução excepcional, ideal para miniaturas.',
-    bestFor: 'Miniaturas, jóias, modelos dentais, brinquedos detalhados.',
-    avoid: 'Requer EPI, lavagem e cura UV no pós-processo.',
   },
 ];
 

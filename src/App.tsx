@@ -74,14 +74,14 @@ export default function App() {
         position="top-right"
         toastOptions={{
           style: {
-            background: '#0F1115',
-            color: '#FAFAF7',
+            background: '#050505',
+            color: '#FFFFFF',
             border: '1px solid rgba(255,255,255,0.06)',
             borderRadius: '14px',
             fontSize: '14px',
             fontWeight: 500,
           },
-          success: { iconTheme: { primary: '#22D3EE', secondary: '#0F1115' } },
+          success: { iconTheme: { primary: '#00AE42', secondary: '#050505' } },
         }}
       />
     </>

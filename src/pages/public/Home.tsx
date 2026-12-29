@@ -15,7 +15,7 @@ import { useSEO } from '@/utils/seo';
 import { categoryPath } from '@/utils/categoryGroups';
 
 export default function Home() {
-  useSEO('Tudo para impressão 3D', 'Filamentos, resinas, impressoras 3D e suporte especializado. Loja física em Bento Gonçalves/RS.');
+  useSEO('Tudo para impressão 3D', 'Filamentos, impressoras 3D e suporte especializado. Loja física em Bento Gonçalves/RS.');
   const products = useAdminDataStore((s) => s.products.filter((p) => p.active));
 
   const highlights = products.filter((p) => p.isHighlight);

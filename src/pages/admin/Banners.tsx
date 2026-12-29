@@ -31,7 +31,7 @@ export default function Banners() {
       active: true,
       order: banners.length + 1,
       bgFrom: '#0F1115',
-      bgTo: '#22D3EE',
+      bgTo: '#00AE42',
     });
   }
 
@@ -85,7 +85,7 @@ export default function Banners() {
               ) : (
                 <div
                   className="absolute inset-0"
-                  style={{ background: `linear-gradient(135deg, ${b.bgFrom ?? '#0F1115'}, ${b.bgTo ?? '#22D3EE'})` }}
+                  style={{ background: `linear-gradient(135deg, ${b.bgFrom ?? '#0F1115'}, ${b.bgTo ?? '#00AE42'})` }}
                 />
               )}
               <div className="relative z-10 p-5">

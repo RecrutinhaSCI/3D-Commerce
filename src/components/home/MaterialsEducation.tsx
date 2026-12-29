@@ -6,22 +6,17 @@ const items = [
   {
     name: 'PLA',
     desc: 'Fácil de imprimir e ideal para iniciantes. Excelente para protótipos e itens decorativos.',
-    color: '#22D3EE',
+    color: '#00AE42',
   },
   {
     name: 'PETG',
     desc: 'Resistência mecânica e química, acabamento brilhante. Bom para peças funcionais.',
-    color: '#34D399',
+    color: '#050505',
   },
   {
     name: 'ABS',
     desc: 'Alta resistência térmica e mecânica. Indicado para peças funcionais sob calor.',
     color: '#F472B6',
-  },
-  {
-    name: 'Resina',
-    desc: 'Detalhamento extremo para impressoras LCD/SLA. Ideal para miniaturas e jóias.',
-    color: '#A78BFA',
   },
 ];
 
@@ -33,10 +28,10 @@ export function MaterialsEducation() {
           <p className="eyebrow">Materiais explicados</p>
           <h2 className="section-title">Em dúvida sobre qual material usar?</h2>
           <p className="mt-3 text-base text-ink-mute">
-            Conheça os principais filamentos e resinas que trabalhamos e escolha o que combina com o seu projeto.
+            Conheça os principais filamentos com que trabalhamos e escolha o que combina com o seu projeto.
           </p>
         </div>
-        <Carousel ariaLabel="Materiais" itemClassName="w-[78%] sm:w-[45%] lg:w-[24%]">
+        <Carousel ariaLabel="Materiais" itemClassName="w-[78%] sm:w-[45%] lg:w-[calc((100%-2.5rem)/3)]">
           {items.map((it, i) => (
             <motion.div
               key={it.name}

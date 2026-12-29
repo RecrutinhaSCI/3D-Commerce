@@ -27,7 +27,7 @@ export function Footer() {
           <Logo />
           <p className="mt-4 text-sm leading-relaxed text-ink-mute">
             {settings.footerDescription ||
-              'Especialistas em impressoras 3D, filamentos, resinas e acessórios. Loja física em Bento Gonçalves e envio para todo o Brasil.'}
+              'Especialistas em impressoras 3D, filamentos e acessórios. Loja física em Bento Gonçalves e envio para todo o Brasil.'}
           </p>
           {settings.footerShowSocials && (
             <div className="mt-5 flex items-center gap-3">

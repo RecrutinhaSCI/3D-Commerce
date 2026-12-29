@@ -5,7 +5,7 @@ const items = [
   { icon: MapPin, title: 'Loja física confiável', desc: 'Atendimento presencial em Bento Gonçalves/RS.' },
   { icon: Truck, title: 'Envio nacional', desc: 'Despacho ágil para todo o Brasil.' },
   { icon: Wrench, title: 'Suporte técnico', desc: 'Acompanhamos sua impressão do unboxing à primeira peça.' },
-  { icon: ShieldCheck, title: 'Compra segura', desc: 'Pagamento criptografado e garantia em todos os produtos.' },
+  { icon: ShieldCheck, title: 'Compra segura', desc: 'Pagamento criptografado e 1 ano de garantia nas impressoras.' },
   { icon: MessageCircle, title: 'Atendimento direto', desc: 'WhatsApp humano sempre que você precisar.' },
 ];
 

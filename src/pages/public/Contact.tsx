@@ -120,8 +120,11 @@ export default function Contact() {
           </div>
           <div className="card p-6">
             <h3 className="text-base font-bold">Horário de atendimento</h3>
-            <p className="mt-2 text-sm text-ink-mute">Segunda a sexta: 9h às 19h</p>
-            <p className="text-sm text-ink-mute">Sábado: 9h às 13h</p>
+            <ul className="mt-2 text-sm text-ink-mute">
+              {site.openingHours.map((h) => (
+                <li key={h.days}>{h.days}: {h.hours}</li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

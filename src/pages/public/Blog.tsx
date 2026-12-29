@@ -56,7 +56,7 @@ export default function Blog() {
           >
             {/* Capa do admin (Vercel Blob); sem capa = ilustração gerada de sempre. */}
             <img
-              src={p.cover || bannerSvg(p.title, i, ['#0F1115', i % 2 === 0 ? '#22D3EE' : '#A78BFA'])}
+              src={p.cover || bannerSvg(p.title, i, ['#050505', i % 2 === 0 ? '#00AE42' : '#007A2F'])}
               alt=""
               loading="lazy"
               className="aspect-[2/1] w-full object-cover"

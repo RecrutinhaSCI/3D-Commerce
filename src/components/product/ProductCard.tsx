@@ -49,7 +49,7 @@ export function ProductCard({ product, reveal = true }: { product: Product; reve
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.35 }}
       whileHover={{ y: -4 }}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-line/70 bg-bg-card shadow-soft transition-all duration-300 hover:border-ink/20 hover:shadow-[0_20px_50px_-15px_rgba(15,17,21,0.18)]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-ink-line/70 bg-bg-card shadow-soft transition-all duration-300 hover:border-ink/20 hover:shadow-[0_20px_50px_-15px_rgba(5,5,5,0.18)]"
     >
       <Link to={`/produto/${product.slug}`} className="relative block overflow-hidden bg-bg-soft">
         <div className="absolute left-3 top-3 z-10 flex flex-col gap-1">

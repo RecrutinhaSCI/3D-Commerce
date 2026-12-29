@@ -213,7 +213,7 @@ export default function CustomerAccount() {
               <p className="text-sm font-bold">Meus pedidos</p>
               <p className="mt-0.5 text-xs text-ink-mute">Histórico e status</p>
             </div>
-            <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-50 text-cyan-700">
+            <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent/15 text-ink">
               <Package className="h-5 w-5" />
             </span>
           </Link>
