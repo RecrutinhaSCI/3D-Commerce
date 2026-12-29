@@ -12,7 +12,7 @@ export function WhatsappFloating() {
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 0.6, type: 'spring', stiffness: 300, damping: 20 }}
       whileHover={{ scale: 1.05 }}
-      className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 rounded-full bg-emerald-500 px-4 py-3 text-sm font-semibold text-white shadow-2xl hover:bg-emerald-600"
+      className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 rounded-full bg-accent px-4 py-3 text-sm font-semibold text-ink shadow-2xl hover:bg-accent-soft"
       aria-label="Falar no WhatsApp"
     >
       <MessageCircle className="h-5 w-5" />

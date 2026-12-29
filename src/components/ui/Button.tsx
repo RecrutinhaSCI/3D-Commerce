@@ -15,7 +15,7 @@ const variants: Record<Variant, string> = {
   primary: 'bg-ink text-bg hover:bg-graphite-dark',
   secondary: 'bg-bg-soft text-ink hover:bg-ink/10 border border-ink-line',
   ghost: 'text-ink hover:bg-ink/5',
-  whatsapp: 'bg-emerald-500 text-white hover:bg-emerald-600',
+  whatsapp: 'bg-accent text-ink hover:bg-accent-soft',
   danger: 'bg-rose-500 text-white hover:bg-rose-600',
   accent: 'bg-accent text-ink hover:bg-accent-soft',
 };

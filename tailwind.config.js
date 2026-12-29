@@ -22,6 +22,8 @@ export default {
         accent: {
           DEFAULT: '#00AE42',
           soft: '#4FD17F',
+          // Texto e ícone pequeno sobre fundo claro (AA no branco).
+          dark: '#007A2F',
         },
         brand: {
           DEFAULT: '#050505',

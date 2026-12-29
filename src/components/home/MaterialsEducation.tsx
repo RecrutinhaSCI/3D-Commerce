@@ -16,7 +16,7 @@ const items = [
   {
     name: 'ABS',
     desc: 'Alta resistência térmica e mecânica. Indicado para peças funcionais sob calor.',
-    color: '#F472B6',
+    color: '#6B7280',
   },
 ];
 

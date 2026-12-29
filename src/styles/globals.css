@@ -39,7 +39,7 @@
     @apply btn text-ink hover:bg-ink/5;
   }
   .btn-whatsapp {
-    @apply btn bg-emerald-500 text-white hover:bg-emerald-600 hover:shadow-lg hover:shadow-emerald-500/20;
+    @apply btn bg-accent text-ink hover:bg-accent-soft hover:shadow-lg hover:shadow-accent/20;
   }
   .btn-danger {
     @apply btn bg-rose-500 text-white hover:bg-rose-600;

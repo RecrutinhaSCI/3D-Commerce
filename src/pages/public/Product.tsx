@@ -250,12 +250,12 @@ export default function Product() {
               )}
             </div>
             {savings > 0 && (
-              <p className="mt-1.5 text-sm font-semibold text-emerald-600">
+              <p className="mt-1.5 text-sm font-semibold text-accent-dark">
                 Você economiza {formatBRL(savings)} ({discount}%)
               </p>
             )}
-            <p className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+            <p className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-dark">
+              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
               {formatBRL(pix)} no Pix
               {settings.pixDiscountPercent > 0 && (
                 <span className="font-normal text-ink-mute">({settings.pixDiscountPercent}% off)</span>
@@ -314,7 +314,7 @@ export default function Product() {
                     Poucas unidades ({product.stock} restante{product.stock > 1 ? 's' : ''})
                   </span>
                 ) : (
-                  <span className="text-xs text-emerald-600">{product.stock} em estoque</span>
+                  <span className="text-xs text-accent-dark">{product.stock} em estoque</span>
                 ))}
             </div>
           )}
@@ -344,7 +344,7 @@ export default function Product() {
                 href={quoteHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block w-full text-center text-xs font-semibold text-ink-mute hover:text-emerald-600"
+                className="block w-full text-center text-xs font-semibold text-ink-mute hover:text-accent-dark"
               >
                 Tirar dúvida ou pedir orçamento pelo WhatsApp →
               </a>

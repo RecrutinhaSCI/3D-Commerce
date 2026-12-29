@@ -31,7 +31,7 @@ export function PhysicalStore() {
               </a>
             </li>
             <li className="flex items-start gap-2 text-ink-soft">
-              <MessageCircle className="mt-0.5 h-4 w-4 text-emerald-500" />
+              <MessageCircle className="mt-0.5 h-4 w-4 text-accent-dark" />
               Atendimento de terça a domingo
             </li>
           </ul>

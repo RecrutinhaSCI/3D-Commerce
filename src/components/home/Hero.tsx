@@ -100,7 +100,7 @@ export function Hero() {
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border border-bg/15 bg-bg/[0.04] px-6 py-3.5 text-sm font-bold text-bg backdrop-blur transition hover:bg-bg/10"
             >
-              <MessageCircle className="h-4 w-4 text-emerald-400" /> Falar no WhatsApp
+              <MessageCircle className="h-4 w-4 text-accent" /> Falar no WhatsApp
             </a>
           </div>
 

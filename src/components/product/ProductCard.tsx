@@ -105,8 +105,8 @@ export function ProductCard({ product, reveal = true }: { product: Product; reve
             {product.promoPrice ? formatBRL(product.price) : ' '}
           </p>
           <p className="price-display text-xl font-bold leading-none text-ink">{formatBRL(effective)}</p>
-          <p className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+          <p className="inline-flex items-center gap-1 text-[11px] font-semibold text-accent-dark">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
             {formatBRL(pix)} no Pix
           </p>
         </div>
@@ -138,11 +138,11 @@ export function ProductCard({ product, reveal = true }: { product: Product; reve
                   href={whatsappProduct(product)}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center justify-center rounded-xl border border-ink-line bg-bg-soft px-2.5 transition hover:border-emerald-400 hover:bg-emerald-50"
+                  className="inline-flex items-center justify-center rounded-xl border border-ink-line bg-bg-soft px-2.5 transition hover:border-accent hover:bg-accent/10"
                   onClick={(e) => e.stopPropagation()}
                   aria-label="Tirar dúvida no WhatsApp"
                 >
-                  <MessageCircle className="h-4 w-4 text-emerald-600" />
+                  <MessageCircle className="h-4 w-4 text-accent-dark" />
                 </a>
               )}
             </>

@@ -172,7 +172,7 @@ export function Header() {
               href={whatsappContact()}
               target="_blank"
               rel="noreferrer"
-              className="hidden rounded-lg p-2 text-ink-soft hover:bg-ink/5 hover:text-emerald-600 md:inline-flex"
+              className="hidden rounded-lg p-2 text-ink-soft hover:bg-ink/5 hover:text-accent-dark md:inline-flex"
               aria-label="WhatsApp"
             >
               <MessageCircle className="h-5 w-5" />
